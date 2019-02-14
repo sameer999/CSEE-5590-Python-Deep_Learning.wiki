@@ -123,7 +123,7 @@ Based on the URL, web page is extracted using Request library functions.
 
 Extracted Page is then parsed using Beautiful soup-html parser to get a defined structure .
 
-Using specific tags we extract the required content(states and their capitals) from the table and store it in a file href.txt which is initially opened in write mode.
+Using specific tags we extract the required content(states and their capitals) from the table and store it in a file **href.txt** which is initially opened in write mode.
 
 ### Program:
 
