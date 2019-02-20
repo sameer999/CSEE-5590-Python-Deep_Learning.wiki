@@ -70,7 +70,7 @@ Predict the class label by using Features of testing data.
 
 This predicted value is then compared with known class label and evaluation parameters like accuracy, precision, recall are determined to calculate how the model works.
 
-**RBF kernel SVM** has the **better accuracy** with 1.
+**RBF kernel SVM** has the **better accuracy** with 1 since it maps the samples into **multi dimensional space**.
 
 **Program:**
 
@@ -79,5 +79,14 @@ This predicted value is then compared with known class label and evaluation para
 **Output:**
 
 ![](https://github.com/sameer999/CSEE-5590-Python/blob/master/ICP4/Documentation/Screenshot%20(171).png)
+
+# References:
+
+1. https://www.datacamp.com/community/tutorials/naive-bayes-scikit-learn
+
+2. https://www.datacamp.com/community/tutorials/svm-classification-scikit-learn-python
+
+3. https://stackabuse.com/implementing-svm-and-kernel-svm-with-pythons-scikit-learn
+
 
 
