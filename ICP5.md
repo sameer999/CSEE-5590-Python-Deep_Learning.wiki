@@ -1,4 +1,25 @@
-Filling the null values:
+**Correlation:**
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/ICP5/Documentation/Screenshot%20(172).png)
+
+**K-means clustering:**
+
+Program:
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/ICP5/Documentation/Screenshot%20(173).png)
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/ICP5/Documentation/Screenshot%20(174).png)
+
+Output:
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/ICP5/Documentation/Screenshot%20(175).png)
+
+**Silhouette Score:**
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/ICP5/Documentation/Screenshot%20(176).png)
+
+
+**Filling the null values:**
 
 1.
 
@@ -19,6 +40,16 @@ If the feature values are categorical or mixed, then they can be imputed with th
 4.
 
 Using a Machine Learning model, Predicting the missing values can also be done.
+
+In the given dataset Age is strongly correlated with the Target, so replacing the null values with mean is right approach.
+
+**References:**
+
+1.https://www.datacamp.com/community/tutorials/k-means-clustering-python
+
+
+  
+
 
 
 
