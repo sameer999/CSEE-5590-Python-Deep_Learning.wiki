@@ -10,9 +10,9 @@
 
 **1.**
 
-Patient dataset is taken and is analyzed for null values with isnull().sum(). 
+Patient dataset is taken and is analyzed for null values with isnull().sum() method. 
 
-Comfort column has null vlaues and these nulls are replaced with mean.
+Comfort column has null vlaues and these nulls are replaced with their respective mean value.
 
 Data is scaled with Standard scalar before classifiers are built.
 
@@ -70,9 +70,9 @@ Silhouette score:
 
 **3.**
 
-Read the given input file and perform text analysis using NLP techniques such as tokenization, lemmatization and n-grams using nltk package.
+Read the text from given input file and perform text analysis using NLP techniques such as tokenization, lemmatization and n-grams using nltk package.
 
-Input text is read from the file and it is tokenized using the word_tokenize() method.
+Text is read from the input file and it is tokenized using the word_tokenize() method.
 
 Lemmatization is applied to each word token obtained above using WordNetLemmatizer().
 
@@ -82,7 +82,7 @@ Frequency of the trigrams are calculated with Counter() from Collections package
 
 Top 10 trigrams are extracted with most_common().
 
-To find the sentences containing the most repeated trigrams, given input is tokenized into sentences using sent_tokenize() present in nltk package. Each sentence is then validated using the words in top 10 trigrams. Sentences containing the top 10 trigrams are then extracted and concatenated.
+To find the sentences containing the most repeated trigrams, given input is again tokenized into sentences using sent_tokenize() present in nltk package. Each sentence is then validated using the words in top 10 trigrams. Sentences containing the top 10 trigrams are then extracted and concatenated.
 
 **Program:**
 
@@ -123,7 +123,7 @@ Sentences containing the top10 trigrams are extracted and concatenated:
 
 Servo.csv dataset is taken to perform regression.
 
-Categorical attributes are converted to numeric type by map function.
+Categorical attributes are converted to numeric type by map() function.
 
 Correlation is calculated between columns to determine necessary attributes for building the regressor.
 
