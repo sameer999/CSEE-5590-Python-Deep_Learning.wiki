@@ -8,6 +8,30 @@
 
 **Class Id:** 18
 
+**1.**
+
+Patient dataset is taken and is analyzed for null values with isnull().sum(). 
+
+Comfort column has null vlaues and these nulls are replaced with mean.
+
+Data is scaled with Standard scalar before classifiers are built.
+
+Data is split into test and training sets and clasification techniques are performed to determine comfort level of the patient.
+
+Naive bayes, SVM, KNN classifiers are built and accuracy score is calculated.
+
+**Program:**
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/1_1.JPG)
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/1_2.JPG)
+
+**Output:**
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/1_output.JPG)
+
+
+
 **3.**
 
 Read the given input file and perform text analysis using NLP techniques such as tokenization, lemmatization and n-grams using nltk package.
