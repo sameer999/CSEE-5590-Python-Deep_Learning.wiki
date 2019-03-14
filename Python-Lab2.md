@@ -20,6 +20,8 @@ Data is split into test and training sets and clasification techniques are perfo
 
 Naive bayes, SVM, KNN classifiers are built and accuracy score is calculated.
 
+KNN classifier gives better accuracy.
+
 **Program:**
 
 ![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/1_1.JPG)
@@ -29,6 +31,40 @@ Naive bayes, SVM, KNN classifiers are built and accuracy score is calculated.
 **Output:**
 
 ![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/1_output.JPG)
+
+
+
+**2.**
+
+holiday.csv dataset is loaded and correlation is calculated between all columns.
+
+Since correlation values for all columns with 1st column are greater than 0.6, all those columns are considered for clustering.
+
+Data is pre-processed and normalized with Standard scalar.
+
+K-means clustering is then applied with k=3 obtained from elbow method.
+
+Silhouette score and elbow method graphs are displayed.
+
+**Program:**
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/2_1.JPG)
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/2_2.JPG)
+
+**Output:**
+
+Elbow method:
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/2_o1.JPG)
+
+Clusters:
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/2_o2.JPG)
+
+Silhouette score:
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/2_o3.JPG)
 
 
 
@@ -81,6 +117,58 @@ Sentence tokens:
 Sentences containing the top10 trigrams are extracted and concatenated:
 
 ![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/3_extracrated_sentences_concatenated.JPG)
+
+
+**4.**
+
+Servo.csv dataset is taken to perform regression.
+
+Categorical attributes are converted to numeric type by map function.
+
+Correlation is calculated between columns to determine necessary attributes for building the regressor.
+
+Target is 'pgain'.
+
+'vgain' has correlation of 0.8 and remaining attributes have less than 0.5 hence these features are dropped from training set.
+
+Data is split into training and test data.
+
+Train data is then scaled using Standard scaler.
+
+Regression model is created, trained using features and predicted the target values.
+
+Evaluation metrics such as Variance, Mean Square Error are calculated and ploy for actual and predicted values are displayed.
+
+**Program:**
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/4_1.JPG)
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/4_2.JPG)
+
+**Output:**
+
+Variance and Mean Square Error:
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/4_o1.JPG)
+
+![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/4_o2.JPG)
+
+
+**References:**
+
+1.[https://www.datacamp.com/courses/multiple-and-logistic-regression](https://www.datacamp.com/courses/multiple-and-logistic-regression)
+
+2.[https://www.datacamp.com/courses/supervised-learning-with-scikit-learn](https://www.datacamp.com/courses/supervised-learning-with-scikit-learn)
+
+3.[https://www.datacamp.com/courses/linear-classifiers-in-python](https://www.datacamp.com/courses/linear-classifiers-in-python)
+
+4.[https://www.datacamp.com/community/tutorials/naive-bayes-scikit-learn](https://www.datacamp.com/community/tutorials/naive-bayes-scikit-learn)
+
+
+
+
+
+
 
 
 
