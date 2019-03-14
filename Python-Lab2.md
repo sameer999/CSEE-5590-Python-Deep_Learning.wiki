@@ -44,7 +44,7 @@ Trigrams:
 
 ![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/3_trigrams.JPG)
 
-Top10 trigrams:
+Top10 trigrams and their frequency:
 
 ![](https://github.com/sameer999/CSEE-5590-Python/blob/master/Lab-2/Documentation/3_top10trigrams_1.JPG)
 
