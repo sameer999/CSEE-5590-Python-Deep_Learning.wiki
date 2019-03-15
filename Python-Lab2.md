@@ -12,11 +12,13 @@
 
 Patient dataset is taken and is analyzed for null values with isnull().sum() method. 
 
-Comfort column has null vlaues and these nulls are replaced with their respective mean value.
+Categorical attributes are converted to numeric type.
+
+Comfort column has null values and these nulls are replaced with their respective mean value.
 
 Data is scaled with Standard scalar before classifiers are built.
 
-Data is split into test and training sets and clasification techniques are performed to determine comfort level of the patient.
+Data is split into test and training sets and classification techniques are performed to determine comfort level of the patient.
 
 Naive bayes, SVM, KNN classifiers are built and accuracy score is calculated.
 
