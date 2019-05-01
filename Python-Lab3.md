@@ -123,9 +123,12 @@ i. when activation function is changed from 'softmax' to 'sigmoid'
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_2.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_3.JPG)
+
 
 ii. when epochs are decreased from 100 to 50
 
@@ -142,6 +145,90 @@ iii. when optimizer is changed from Adam to SGD
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_optimizer_sgd_2.JPG)
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_optimizer_sgd_3.JPG)
+
+**3.**
+
+**Build a CNN model to implement Image classification**
+
+Dataset : 10-monkey-species.zip
+
+dataset is unzipped initially into training.zip and validation.zip and finally into images.
+
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/3_unzipping.JPG)
+
+Loaded into a dataframe after preprocessing. 
+
+Monkey labels are mapped to individual values.
+
+All the images are grouped according to labels and stored in a dictionary.
+
+Then a model is created by adding a layer with 'softmax' activation function and with 10 hidden layers.
+
+batch size: 8
+
+classes: 10 
+
+optimizer: RMSProp()
+
+epochs: 100
+
+Loss and Accuracy graphs are plotted and accuracy is displayed.
+
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/3_accuracy.JPG)
+
+**4.**
+
+**Build a CNN model to implement text classification**
+
+Dataset: movie review dataset (train.tsv, test.tsv)
+
+After loading the dataset into a dataframe, it is tokenized and stemmed with Snowball-Stemmer by avoiding the stopwords.
+
+Both the processed train and test data is concatenated and stored in a dictionary.
+
+Words are then converted to token-id's before fed into the model.
+
+A CNN model is then created with 3 layers.
+
+activation functions: 'relu', 'relu', 'sigmoid'
+
+optimizer: RMSProp()
+
+batch size: 256 
+
+epochs: 5
+
+Model is evaluated for accuracy and is saved finally.
+
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/4_1.JPG)
+
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/4_2.JPG)
+
+**5. **
+
+**Build a LSTM model to implement text classification**
+
+Dataset: movie review dataset (train.tsv, test.tsv)
+
+After loading the dataset into a dataframe, it is tokenized and stemmed with Snowball-Stemmer by avoiding the stopwords.
+
+Both the processed train and test data is concatenated and stored in a dictionary.
+
+Words are then converted to token-id's before fed into the model.
+
+A LSTM model is then created by adding a layer with 'sigmoid' activation function.
+
+optimizer: Adam()
+
+batch size: 256 
+
+epochs: 5
+
+Model is evaluated for accuracy and is saved finally.
+
+
+
+
 
 
 
