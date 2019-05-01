@@ -285,8 +285,6 @@ Model is evaluated for accuracy and is saved finally.
 
 **CNN is better model** than LSTM to obtain better accuracy for text classification with almost same features (learning rate, epochs, batch size).
 
-As the number of epochs are increased, accuracy also increases.
-
 
 **References:**
 
