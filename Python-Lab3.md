@@ -30,7 +30,9 @@ epochs: 25
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_2.JPG)
+
 
 **1a.**
 
@@ -38,7 +40,9 @@ Plots for Loss and MAE are visualised on the Tensorboard.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_tensorboard1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_tensorboard2.JPG)
+
 
 **1b.**
 
@@ -46,15 +50,20 @@ i. when learning rate is changed
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_lr_0.01_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_lr_0.01_2.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_lr_0.01_3.JPG)
+
 
 ii. when batch size is changed from 256 to 64
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_batch_size_256_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_batch_size_256_2.JPG)
+
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_batch_size_256_3.JPG)
 
@@ -63,17 +72,23 @@ iii. when optimizer is changed Adam to SGD
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sgd_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sgd_2.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sgd_3.JPG)
+
 
 iv. when activation function is changed 'tanh' to 'sigmoid'
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sigmoid_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sigmoid_2.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sigmoid_3.JPG)
+
 
 
 
@@ -107,13 +122,16 @@ epochs: 100
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2.JPG)
 
+
 **2b.**
 
 **Plots for Loss and Accuracy are displayed on Tensorboard**
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_2.JPG)
+
 
 **2c.**
 
@@ -124,27 +142,36 @@ i. when activation function is changed from 'softmax' to 'sigmoid'
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_1.JPG)
 
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_2.JPG)
 
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_3.JPG)
+
 
 
 ii. when epochs are decreased from 100 to 50
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_epochs_50_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_epochs_50_2.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_epochs_50_3.JPG)
+
 
 iii. when optimizer is changed from Adam to SGD
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_optimizer_sgd_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_optimizer_sgd_2.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_optimizer_sgd_3.JPG)
+
 
 **3.**
 
@@ -155,6 +182,7 @@ Dataset : 10-monkey-species.zip
 dataset is unzipped initially into training.zip and validation.zip and finally into images.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/3_unzipping.JPG)
+
 
 Loaded into a dataframe after preprocessing. 
 
@@ -175,6 +203,7 @@ epochs: 100
 Loss and Accuracy graphs are plotted and accuracy is displayed.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/3_accuracy.JPG)
+
 
 **4.**
 
@@ -202,7 +231,9 @@ Model is evaluated for accuracy and is saved finally.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/4_1.JPG)
 
+
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/4_2.JPG)
+
 
 **5. **
 
@@ -225,6 +256,13 @@ batch size: 256
 epochs: 5
 
 Model is evaluated for accuracy and is saved finally.
+
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/5_1.JPG)
+
+
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/5_2.JPG)
+
+
 
 
 
