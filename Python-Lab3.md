@@ -36,7 +36,8 @@ epochs: 25
 
 **1a.**
 
-Plots for Loss and MAE are visualised on the Tensorboard.
+
+**Plots for Loss and MAE are visualised on the Tensorboard.**
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_tensorboard1.JPG)
 
@@ -46,7 +47,9 @@ Plots for Loss and MAE are visualised on the Tensorboard.
 
 **1b.**
 
-i. when learning rate is changed
+**i. when learning rate is changed from 0.1 to 0.01**
+
+**Loss increases** slightly and accuracy decreases slightly.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_lr_0.01_1.JPG)
 
@@ -57,7 +60,9 @@ i. when learning rate is changed
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_lr_0.01_3.JPG)
 
 
-ii. when batch size is changed from 256 to 64
+**ii. when batch size is changed from 256 to 64**
+
+**Accuracy increases** and loss decreases.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_batch_size_256_1.JPG)
 
@@ -68,7 +73,9 @@ ii. when batch size is changed from 256 to 64
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_batch_size_256_3.JPG)
 
 
-iii. when optimizer is changed Adam to SGD
+**iii. when optimizer is changed Adam to SGD**
+
+**Loss increases** and Accuracy decreases.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sgd_1.JPG)
 
@@ -79,7 +86,9 @@ iii. when optimizer is changed Adam to SGD
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sgd_3.JPG)
 
 
-iv. when activation function is changed 'tanh' to 'sigmoid'
+**iv. when activation function is changed 'tanh' to 'sigmoid'**
+
+**Accuracy increases** and loss decreases.
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/1_sigmoid_1.JPG)
 
@@ -137,7 +146,10 @@ epochs: 100
 
 **Changing 3 hyper parameters and observing the accuracy**
 
-i. when activation function is changed from 'softmax' to 'sigmoid'
+**i. when activation function is changed from 'softmax' to 'sigmoid'**
+
+**Accuracy increases **and loss decreases.
+
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_1.JPG)
 
@@ -151,7 +163,10 @@ i. when activation function is changed from 'softmax' to 'sigmoid'
 
 
 
-ii. when epochs are decreased from 100 to 50
+**ii. when epochs are decreased from 100 to 50**
+
+**Accuracy increases** and loss decreases.
+
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_epochs_50_1.JPG)
 
@@ -162,7 +177,10 @@ ii. when epochs are decreased from 100 to 50
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_epochs_50_3.JPG)
 
 
-iii. when optimizer is changed from Adam to SGD
+**iii. when optimizer is changed from Adam to SGD**
+
+Accurcacy decreases and **loss increases**.
+
 
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_optimizer_sgd_1.JPG)
 
@@ -209,7 +227,7 @@ Loss and Accuracy graphs are plotted and accuracy is displayed.
 
 **Build a CNN model to implement text classification**
 
-Dataset: movie review dataset (train.tsv, test.tsv)
+Dataset used: movie review dataset (train.tsv, test.tsv)
 
 After loading the dataset into a dataframe, it is tokenized and stemmed with Snowball-Stemmer by avoiding the stopwords.
 
@@ -263,7 +281,18 @@ Model is evaluated for accuracy and is saved finally.
 ![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/5_2.JPG)
 
 
+6.
 
+**CNN is better model** than LSTM to obtain better accuracy for text classification with almost same features (learning rate, epochs, batch size).
+
+As the number of epochs are increased, accuracy also increases.
+
+
+**References:**
+
+1. www.kaggle.com
+
+2. www.datacamp.com
 
 
 
