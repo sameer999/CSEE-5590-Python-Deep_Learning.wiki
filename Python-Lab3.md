@@ -121,11 +121,11 @@ epochs: 100
 
 i. when activation function is changed from 'softmax' to 'sigmoid'
 
-![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab3/Documentation/2_activation_sigmoid_1.JPG)
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_1.JPG)
 
-![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab3/Documentation/2_activation_sigmoid_2.JPG)
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_2.JPG)
 
-![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab3/Documentation/2_activation_sigmoid_3.JPG)
+![](https://github.com/sameer999/CSEE-5590-Python-Deep_Learning/blob/master/Lab-3/Documentation/2_activation_sigmoid_3.JPG)
 
 ii. when epochs are decreased from 100 to 50
 
